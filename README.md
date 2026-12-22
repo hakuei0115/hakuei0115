@@ -11,7 +11,7 @@
   />
 </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-hakuei0115-524B5A?logo=github&logoColor=white)](https://github.com/hakuei0115) [![Blog](https://img.shields.io/badge/Blog-Read%20my%20posts-8A83AA?logo=hexo&logoColor=white)](https://hakueiweb.site/)
+[![GitHub](https://img.shields.io/badge/GitHub-hakuei0115-524B5A?logo=github&logoColor=white)](https://github.com/hakuei0115) [![Blog](https://img.shields.io/badge/Blog-Read%20my%20posts-8A83AA?logo=hexo&logoColor=white)](https://blog.hakueiweb.site)
 
 </div>
 
