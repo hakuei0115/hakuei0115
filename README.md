@@ -58,12 +58,13 @@ I'm an AI engineer working at the intersection of **large language models, agent
 
 ## ✦ Meet Luchi
 
-<img src="./assets/luchi/luchi-portrait.jpg" alt="Luchi, a silver-white-haired AI maid with silver-gray eyes" width="190px" align="right" />
+<img src="./assets/luchi/luchi-portrait.png" alt="Luchi, a silver-white-haired AI maid with silver-gray eyes" width="240" align="right" />
 
 **Luchi (露希)** is my original AI maid companion and the visual mascot of **Maid Core**. Her gentle silver-gray eyes and silver-white wavy hair represent the softer side of a deeply technical project: how can an AI companion remain consistent, remember meaningful interactions, and grow through shared experiences?
 
 Maid Core explores that question through **persona design, long-term memory, LLM integration, and future voice / Live2D experiences**.
 
+<br clear="all" />
 
 <p align="center">
   <img
@@ -71,9 +72,6 @@ Maid Core explores that question through **persona design, long-term memory, LLM
     alt="GitHub Streak Stats"
   />
 </p>
-
-
-<br clear="all" />
 
 ---
 
