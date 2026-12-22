@@ -25,20 +25,34 @@ I'm an AI engineer working at the intersection of **large language models, agent
 
 ## ✦ Selected Work
 
-| Project | Focus | Availability |
-|:--|:--|:--|
-| **SynapsePT** | Coordinated multi-agent autonomous penetration testing framework | Research project |
-| **Maid Core** | Personal AI companion with persona, cross-session memory, and a future Live2D interface | Personal project |
-| [**management_platform**](https://github.com/hakuei0115/management_platform) | Application engineering and platform development | Public repository |
-| [**freyja_project**](https://github.com/hakuei0115/freyja_project) | Front-end / web project | Public repository |
+### 🔬 Research
 
-> Some research and personal projects are not publicly hosted in this GitHub account. The project names above are descriptions, not links to nonexistent repositories.
+| Project | Focus |
+|:--|:--|
+| [**SynapsePT**](https://github.com/hakuei0115/SynapsePT) | Coordinated multi-agent framework for autonomous penetration testing in authorized lab environments. 🏆 **Best Paper Award, ICGEC 2026** · 🎓 [**Master's Thesis Excellence Award (優等獎), 2026**](https://docs.google.com/document/d/1W0RMj33A_kvXmVLGi-Cw4w7UdI6c0mh3/edit), 中華民國民生電子學會 · [Thesis](https://hdl.handle.net/11296/fyw9rw) |
+
+### 🛠️ Engineering
+
+| Project | Focus | Stack |
+|:--|:--|:--|
+| [**Linewatch**](https://github.com/hakuei0115/linewatch-demo) | Equipment monitoring, anomaly alerts and maintenance work orders, built entirely on synthetic data | Vue 3, Node.js, MariaDB, Redis, Docker |
+| [**journal-automation-tool**](https://github.com/hakuei0115/journal-automation-tool) | Extracts article information from journal PDFs for publishing workflows | Python, optional n8n |
+| [**fruit-recognize**](https://github.com/hakuei0115/fruit-recognize) | University capstone project on fruit image recognition | Python, TensorFlow |
+| [**freyja_project**](https://github.com/hakuei0115/freyja_project) | Hotel room booking and membership site (course project) | Nuxt 3 |
+
+### 🌙 Personal
+
+| Project | Focus |
+|:--|:--|
+| [**Luchi Desktop Pet**](https://github.com/hakuei0115/Luchi-Desktop-Pet) | A lightweight Windows desktop pet featuring Luchi, built with C# and WPF |
+| [**Starlit Library Theme**](https://github.com/hakuei0115/Starlit-Library-Theme) | A gentle, starlit technical library theme built with Astro |
+| **Maid Core** | AI companion with persona and cross-session memory, with a future Live2D interface (not public) |
 
 ## ✦ Toolbox
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-524B5A?style=flat-square&logo=python&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-524B5A?style=flat-square&logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-524B5A?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-524B5A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-524B5A?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-524B5A?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-524B5A?style=flat-square&logo=git&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-8A83AA?style=flat-square) ![AI%20Agents](https://img.shields.io/badge/AI%20Agents-8A83AA?style=flat-square)
+![Python](https://img.shields.io/badge/Python-524B5A?style=flat-square&logo=python&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-524B5A?style=flat-square&logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-524B5A?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-524B5A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-524B5A?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-524B5A?style=flat-square&logo=vuedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-524B5A?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-524B5A?style=flat-square&logo=git&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-8A83AA?style=flat-square) ![AI%20Agents](https://img.shields.io/badge/AI%20Agents-8A83AA?style=flat-square)
 
 </div>
 
