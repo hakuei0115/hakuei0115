@@ -20,7 +20,7 @@
 I'm an AI engineer working at the intersection of **large language models, agentic systems, and practical software engineering**. I enjoy turning research questions into working prototypes and reliable systems.
 
 - 🔬 **Research:** autonomous penetration testing, multi-agent orchestration, LLM adaptation, and long-term conversational memory.
-- 🛠️ **Engineering:** Python, C#, TypeScript, React / Next.js, Docker, and application modernization.
+- 🛠️ **Engineering:** Python, C#, TypeScript, React / Next.js, Vue, Docker, and application modernization.
 - 🌱 **Exploring:** better AI companions, retrieval, model evaluation, and developer experience.
 
 ## ✦ Selected Work
